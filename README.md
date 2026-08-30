@@ -17,7 +17,6 @@
 - 🔭 **Projet actuel :** Développement d'applications web et mobiles modernes.
 - 🌱 **Apprentissage :** Architecture logicielle, DevOps et Intelligence Artificielle.
 - 💬 **Posez-moi des questions sur :** JavaScript, TypeScript, PHP, Python et architectures API.
-- 📫 **Contact :** [WhatsApp](https://wa.me/+24177519644)
 - ⚡ **Fun fact :** Je passe autant de temps à optimiser mon code qu'à automatiser mes tâches quotidiennes !
 
 ---
@@ -54,10 +53,22 @@
 
 ---
 
-### 🌐 Retrouvez-moi
+### 📦 Projets Open Source à la une
+
+| Projet | Description | Technologies |
+| :--- | :--- | :--- |
+| **[Nom de ton projet 1](https://github.com/Paul-Elibana)** | Description rapide de ce que fait ton projet principal. | `React` `Node.js` |
+| **[Nom de ton projet 2](https://github.com/Paul-Elibana)** | Une seconde application ou librairie utile. | `TypeScript` `Python` |
+
+---
+
+### 🌐 Me trouver sur le web
 
 <p align="center">
-  <a href="https://wa.me/+24177519644" target="_blank">
+  <a href="https://wa.me/24100000000" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="https://github.com/Paul-Elibana" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
